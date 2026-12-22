@@ -1,0 +1,8 @@
+failure_signature,n_rows,true_positives,false_negatives,recall,mean_predicted_probability
+HDF,28,27,1,0.9642857142857143,0.6296428571428571
+OSF,15,15,0,1.0,0.7229333333333333
+PWF,12,12,0,1.0,0.8220000000000001
+TWF,9,1,8,0.1111111111111111,0.09555555555555556
+no mode flag,2,0,2,0.0,0.042
+HDF+PWF,1,1,0,1.0,0.728
+TWF+OSF,1,1,0,1.0,0.682

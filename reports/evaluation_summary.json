@@ -1,0 +1,33 @@
+{
+  "threshold": 0.167,
+  "test_metrics_default_0.5": {
+    "threshold": 0.5,
+    "precision": 0.8888888888888888,
+    "recall": 0.7058823529411765,
+    "f1": 0.7868852459016393,
+    "pr_auc": 0.8344980543106454,
+    "tn": 1926,
+    "fp": 6,
+    "fn": 20,
+    "tp": 48,
+    "predicted_positives": 54,
+    "n_samples": 2000,
+    "n_positives": 68,
+    "prevalence": 0.034
+  },
+  "test_metrics_tuned": {
+    "threshold": 0.167,
+    "precision": 0.5229357798165137,
+    "recall": 0.8382352941176471,
+    "f1": 0.6440677966101694,
+    "pr_auc": 0.8344980543106454,
+    "tn": 1880,
+    "fp": 52,
+    "fn": 11,
+    "tp": 57,
+    "predicted_positives": 109,
+    "n_samples": 2000,
+    "n_positives": 68,
+    "prevalence": 0.034
+  }
+}

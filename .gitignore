@@ -1,0 +1,15 @@
+# Raw dataset (download separately; see README)
+data/raw/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env

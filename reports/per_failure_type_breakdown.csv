@@ -1,0 +1,6 @@
+failure_mode,n_confirmed_failures_with_mode,true_positives,false_negatives,recall,mean_predicted_probability,flagged_but_labeled_no_failure
+TWF,10,2,8,0.2,0.15419999999999998,0
+HDF,29,28,1,0.9655172413793104,0.6330344827586207,0
+PWF,13,13,0,1.0,0.8147692307692307,0
+OSF,16,16,0,1.0,0.720375,0
+RNF,0,0,0,,,4
